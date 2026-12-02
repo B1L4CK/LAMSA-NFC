@@ -2,913 +2,599 @@
 <html lang="en" dir="ltr">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>LAMSA — NFC Cards & Stickers</title>
-  <meta name="description" content="Custom NFC cards and stickers. Tap. Connect. Done. Order from Ben Ahmed, Morocco.">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='6' fill='%230A0F1A'/%3E%3Cpath d='M8 9a4 4 0 0 1 0 6M11 7a7 7 0 0 1 0 10M14 5a10 10 0 0 1 0 14' fill='none' stroke='%2300E5C0' stroke-width='1.8' stroke-linecap='round'/%3E%3C/svg%3E">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LAMSA — NFC cards for businesses in Ben Ahmed</title>
+  <meta name="description" content="NFC cards with your logo. Customers tap their phone and land on your Instagram, Facebook, Google reviews or business card. Ben Ahmed, Morocco.">
+  <meta name="theme-color" content="#0B1020">
+  <link rel="icon" type="image/jpeg" href="data:image/jpeg;base64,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">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Sora:wght@500;600;700&display=swap" rel="stylesheet">
   <style>
     :root {
-      /* Distinctive palette — not generic tech blue */
-      --ink: #0A0F1A;
-      --ink-soft: #1A2332;
-      --paper: #F8F5F0;
-      --paper-warm: #F0ECE4;
-      --terracotta: #C85C3A;
-      --terracotta-dark: #A0482E;
-      --sand: #D4C4B0;
-      --sage: #6B8E7A;
-      --sage-light: #8AB89C;
-      --cream: #FAF7F3;
-      --stroke: rgba(10,15,26,0.08);
-      --stroke-strong: rgba(10,15,26,0.15);
-      --focus: #00E5C0;
-      --shadow: 0 4px 24px rgba(10,15,26,0.08), 0 1px 3px rgba(10,15,26,0.05);
-      --shadow-strong: 0 12px 48px rgba(10,15,26,0.12), 0 4px 12px rgba(10,15,26,0.08);
-    }
-
-    @media (prefers-color-scheme: dark) {
-      :root {
-        --ink: #F8F5F0;
-        --ink-soft: #E8E0D4;
-        --paper: #0A0F1A;
-        --paper-warm: #111927;
-        --terracotta: #E87A5A;
-        --terracotta-dark: #D46848;
-        --sand: #8B7D6B;
-        --sage: #8AB89C;
-        --sage-light: #A8D4BA;
-        --cream: #151D2D;
-        --stroke: rgba(248,245,240,0.06);
-        --stroke-strong: rgba(248,245,240,0.12);
-        --focus: #00E5C0;
-        --shadow: 0 4px 24px rgba(0,0,0,0.3), 0 1px 3px rgba(0,0,0,0.2);
-        --shadow-strong: 0 12px 48px rgba(0,0,0,0.4), 0 4px 12px rgba(0,0,0,0.25);
-      }
-    }
-
-    @media (prefers-reduced-motion: reduce) {
-      *, *::before, *::after {
-        animation-duration: 0.01ms !important;
-        animation-iteration-count: 1 !important;
-        transition-duration: 0.01ms !important;
-      }
+      --night: #0B1020;
+      --deep: #121A33;
+      --panel: #172044;
+      --line: rgba(160, 180, 255, 0.16);
+      --text: #E9EEFF;
+      --muted: #9AA7CF;
+      --cyan: #22D3EE;
+      --blue: #4F7BFF;
+      --violet: #8B6CFF;
+      --ok: #34D399;
+      --radius: 14px;
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
-
     html { scroll-behavior: smooth; }
-
     body {
-      min-height: 100vh;
-      font-family: 'Geist', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-      background: var(--paper);
-      color: var(--ink);
+      font-family: 'DM Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+      background: var(--night);
+      color: var(--text);
       line-height: 1.6;
       -webkit-font-smoothing: antialiased;
-      -moz-osx-font-smoothing: grayscale;
       overflow-x: hidden;
     }
+    h1, h2, h3 { font-family: 'Sora', 'DM Sans', sans-serif; line-height: 1.15; letter-spacing: -0.02em; }
+    h1 { font-size: clamp(2.4rem, 7vw, 4.2rem); font-weight: 700; }
+    h2 { font-size: clamp(1.6rem, 4vw, 2.3rem); font-weight: 600; }
+    h3 { font-size: 1.05rem; font-weight: 600; }
+    p { color: var(--muted); max-width: 60ch; }
+    a { color: inherit; }
 
-    /* ─── Layout System ─── */
-    .wrapper {
-      width: 100%;
-      max-width: 1200px;
-      margin: 0 auto;
-      padding: 0 24px;
-    }
+    .wrap { width: 100%; max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+    section { padding: 88px 0; }
+    @media (max-width: 700px) { section { padding: 64px 0; } }
 
-    .section { padding: 120px 0; position: relative; }
+    :focus-visible { outline: 3px solid var(--cyan); outline-offset: 3px; border-radius: 6px; }
 
-    @media (max-width: 768px) {
-      .section { padding: 80px 0; }
-      .wrapper { padding: 0 20px; }
-    }
-
-    /* ─── Typography ─── */
-    h1, h2, h3, h4 { font-family: 'Space Grotesk', sans-serif; line-height: 1.15; font-weight: 700; color: var(--ink); }
-    h1 { font-size: clamp(2.5rem, 6vw, 4.5rem); letter-spacing: -0.03em; }
-    h2 { font-size: clamp(1.75rem, 4vw, 2.75rem); letter-spacing: -0.02em; }
-    h3 { font-size: clamp(1.25rem, 2.5vw, 1.5rem); letter-spacing: -0.01em; font-weight: 600; }
-    p { font-size: 1.125rem; color: var(--ink-soft); max-width: 65ch; }
-
-    .eyebrow {
-      font-family: 'Space Grotesk', sans-serif;
-      font-size: 0.75rem;
-      font-weight: 600;
-      letter-spacing: 0.2em;
-      text-transform: uppercase;
-      color: var(--terracotta);
-      margin-bottom: 1rem;
-      display: inline-block;
-    }
-
-    /* ─── The NFC Symbol — Core Design Element ─── */
-    .nfc-symbol {
-      --size: 120px;
-      width: var(--size);
-      height: var(--size);
-      position: relative;
-      border-radius: calc(var(--size) / 4);
-      background: var(--ink);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      box-shadow: var(--shadow-strong);
-      transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.3s ease;
-    }
-
-    .nfc-symbol svg { width: 60%; height: 60%; }
-
-    .nfc-symbol .arc { fill: none; stroke: var(--sage); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; opacity: 0.4; }
-    .nfc-symbol .arc-active { stroke: var(--focus); opacity: 1; filter: drop-shadow(0 0 8px var(--focus)); }
-
-    .nfc-symbol:hover { transform: scale(1.05) rotate(-2deg); box-shadow: 0 20px 60px rgba(10,15,26,0.15), 0 0 40px rgba(0,229,192,0.15); }
-
-    .nfc-symbol.tapped { animation: tapPulse 0.6s cubic-bezier(0.34, 1.56, 0.64, 1); }
-
-    @keyframes tapPulse {
-      0% { transform: scale(1); }
-      30% { transform: scale(0.92); }
-      60% { transform: scale(1.08); }
-      100% { transform: scale(1); }
-    }
-
-    @media (max-width: 768px) {
-      .nfc-symbol { --size: 100px; }
-    }
-
-    /* ─── Ripple Canvas — The Tap Feedback ─── */
-    .ripple-canvas {
-      position: fixed;
-      inset: 0;
-      pointer-events: none;
-      z-index: 9999;
-    }
-
-    /* ─── Buttons ─── */
+    /* ── Buttons ── */
     .btn {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.75rem;
-      padding: 1rem 2rem;
-      border-radius: 100px;
-      font-family: 'Space Grotesk', sans-serif;
-      font-size: 1rem;
-      font-weight: 600;
-      text-decoration: none;
-      border: 2px solid transparent;
-      cursor: pointer;
-      transition: all 0.2s ease;
-      white-space: nowrap;
+      display: inline-flex; align-items: center; justify-content: center; gap: 0.6rem;
+      padding: 0.85rem 1.5rem; border-radius: 999px; border: 1.5px solid transparent;
+      font: 600 1rem 'Sora', sans-serif; text-decoration: none; cursor: pointer;
+      transition: transform 0.15s ease, background 0.15s ease, border-color 0.15s ease;
     }
-
-    .btn:focus-visible { outline: none; box-shadow: 0 0 0 3px var(--focus), 0 0 0 6px var(--paper); }
-
-    .btn-primary {
-      background: var(--ink);
-      color: var(--paper);
-      border-color: var(--ink);
-      box-shadow: var(--shadow);
-    }
-    .btn-primary:hover { background: var(--ink-soft); border-color: var(--ink-soft); transform: translateY(-2px); box-shadow: var(--shadow-strong); }
-    .btn-primary:active { transform: translateY(0); }
-
-    .btn-secondary {
-      background: transparent;
-      color: var(--ink);
-      border-color: var(--stroke-strong);
-    }
-    .btn-secondary:hover { background: var(--ink); color: var(--paper); border-color: var(--ink); }
-
-    .btn-terracotta {
-      background: var(--terracotta);
-      color: var(--paper);
-      border-color: var(--terracotta);
-      box-shadow: var(--shadow);
-    }
-    .btn-terracotta:hover { background: var(--terracotta-dark); border-color: var(--terracotta-dark); transform: translateY(-2px); box-shadow: var(--shadow-strong); }
-
     .btn svg { width: 20px; height: 20px; flex-shrink: 0; }
+    .btn:active { transform: scale(0.97); }
+    .btn-main { background: linear-gradient(120deg, var(--blue), var(--violet)); color: #fff; }
+    .btn-main:hover { filter: brightness(1.1); }
+    .btn-ghost { border-color: var(--line); color: var(--text); background: transparent; }
+    .btn-ghost:hover { border-color: var(--cyan); }
+    .btn-small { padding: 0.55rem 1.1rem; font-size: 0.9rem; }
 
-    @media (max-width: 480px) {
-      .btn { padding: 0.875rem 1.5rem; font-size: 0.9375rem; }
-      .btn span { display: none; }
-      .btn { justify-content: center; }
+    /* ── Top bar ── */
+    .topbar { position: sticky; top: 0; z-index: 20; background: rgba(11, 16, 32, 0.88); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }
+    .topbar .wrap { display: flex; align-items: center; justify-content: space-between; height: 64px; }
+    .brand { display: flex; align-items: center; gap: 0.6rem; font: 700 1.2rem 'Sora', sans-serif; text-decoration: none; letter-spacing: 0.04em; }
+    .brand svg { width: 28px; height: 28px; }
+    .brand-logo { width: 34px; height: 34px; border-radius: 50%; object-fit: cover; display: block; }
+    .card-logo { width: 46px; height: 46px; border-radius: 50%; object-fit: cover; display: block; }
+    .card-top { display: flex; align-items: center; gap: 0.7rem; }
+
+    /* ── Hero ── */
+    .hero { padding: 72px 0 88px; }
+    .hero .wrap { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 3rem; align-items: center; }
+    @media (max-width: 880px) { .hero .wrap { grid-template-columns: 1fr; gap: 2.5rem; } .hero { padding-top: 40px; } }
+    .hero p.lead { font-size: 1.2rem; margin: 1.4rem 0 2rem; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 0.8rem; }
+    .hero-note { margin-top: 1.4rem; font-size: 0.95rem; }
+
+    /* ── Tap demo (the one memorable thing) ── */
+    .tap { display: flex; flex-direction: column; align-items: center; gap: 1.4rem; }
+    .card-demo {
+      position: relative; width: min(320px, 100%); aspect-ratio: 1.6; border-radius: 20px;
+      background: linear-gradient(140deg, var(--panel), #0E1530 60%, #1B1650);
+      border: 1px solid var(--line); cursor: pointer; padding: 1.4rem;
+      display: flex; flex-direction: column; justify-content: space-between;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45), 0 0 0 1px rgba(34, 211, 238, 0.06);
+      transition: transform 0.2s ease;
+      font: inherit; color: inherit; text-align: left;
     }
+    .card-demo:hover { transform: translateY(-4px) rotate(-1deg); }
+    .card-demo:active { transform: scale(0.98); }
+    .card-demo .name { font: 700 1.5rem 'Sora', sans-serif; letter-spacing: 0.08em; }
+    .card-demo .sub { color: var(--muted); font-size: 0.85rem; }
+    .card-demo .nfc { position: absolute; right: 1.2rem; top: 1.2rem; width: 54px; height: 54px; }
+    .nfc path { fill: none; stroke: var(--cyan); stroke-width: 2.2; stroke-linecap: round; }
+    .nfc path:nth-child(1) { opacity: 0.5; }
+    .nfc path:nth-child(2) { opacity: 0.75; }
+    .ring { position: absolute; right: 1.2rem; top: 1.2rem; width: 54px; height: 54px; border-radius: 50%; border: 2px solid var(--cyan); opacity: 0; pointer-events: none; }
+    .card-demo.go .ring { animation: ring 1s ease-out; }
+    .card-demo.go .ring:nth-of-type(2) { animation-delay: 0.18s; }
+    @keyframes ring { from { transform: scale(0.6); opacity: 0.9; } to { transform: scale(5); opacity: 0; } }
 
-    /* ─── Cards ─── */
-    .card {
-      background: var(--paper-warm);
-      border: 1px solid var(--stroke);
-      border-radius: 20px;
-      padding: 2.5rem;
-      box-shadow: var(--shadow);
-      transition: border-color 0.3s ease, box-shadow 0.3s ease, transform 0.3s ease;
+    .phone-chip {
+      display: flex; align-items: center; gap: 0.7rem; min-height: 54px; padding: 0.7rem 1.1rem;
+      border-radius: 14px; background: var(--deep); border: 1px solid var(--line); font-size: 0.95rem;
+      opacity: 0.55; transition: opacity 0.2s ease, border-color 0.2s ease;
     }
-    .card:hover { border-color: var(--stroke-strong); box-shadow: var(--shadow-strong); transform: translateY(-4px); }
+    .phone-chip.show { opacity: 1; border-color: var(--cyan); animation: chipIn 0.35s ease; }
+    .phone-chip .dot { width: 10px; height: 10px; border-radius: 50%; background: var(--muted); flex-shrink: 0; }
+    .phone-chip.show .dot { background: var(--ok); }
+    @keyframes chipIn { from { transform: translateY(8px); } to { transform: translateY(0); } }
 
-    .price-card {
-      text-align: left;
-      position: relative;
-      overflow: hidden;
+    /* ── Steps ── */
+    .steps { background: var(--deep); border-block: 1px solid var(--line); }
+    .steps h2 { margin-bottom: 2.2rem; }
+    .step-list { list-style: none; display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; counter-reset: s; }
+    @media (max-width: 800px) { .step-list { grid-template-columns: 1fr; } }
+    .step-list li { counter-increment: s; border-left: 2px solid var(--line); padding-left: 1.2rem; }
+    .step-list li::before { content: counter(s); display: block; font: 700 1.6rem 'Sora', sans-serif; color: var(--cyan); margin-bottom: 0.3rem; }
+    .step-list h3 { margin-bottom: 0.3rem; }
+    .step-list p { font-size: 0.98rem; }
+
+    /* ── Prices ── */
+    .prices h2 { margin-bottom: 0.6rem; }
+    .price-list { margin-top: 2rem; border-top: 1px solid var(--line); }
+    .price-row { display: grid; grid-template-columns: 1fr auto auto; gap: 1.2rem; align-items: center; padding: 1.3rem 0; border-bottom: 1px solid var(--line); }
+    .price-row h3 { margin-bottom: 0.15rem; }
+    .price-row p { font-size: 0.95rem; }
+    .price { font: 700 1.6rem 'Sora', sans-serif; white-space: nowrap; }
+    .price small { font-size: 0.85rem; color: var(--muted); font-weight: 500; }
+    .save { color: var(--ok); font-size: 0.9rem; font-weight: 600; }
+    @media (max-width: 640px) {
+      .price-row { grid-template-columns: 1fr auto; }
+      .price-row .btn { grid-column: 1 / -1; }
     }
-    .price-card::before {
-      content: '';
-      position: absolute;
-      top: 0; left: 0; right: 0;
-      height: 4px;
-      background: linear-gradient(90deg, var(--terracotta), var(--sage));
-      transform: scaleX(0);
-      transform-origin: left;
-      transition: transform 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+    .free-note { margin-top: 1.6rem; padding: 1rem 1.2rem; border-radius: var(--radius); background: var(--deep); border: 1px solid var(--line); color: var(--text); max-width: none; }
+
+    /* ── Order ── */
+    .order { background: var(--deep); border-top: 1px solid var(--line); }
+    .order .wrap { display: grid; grid-template-columns: 0.8fr 1.2fr; gap: 3rem; align-items: start; }
+    @media (max-width: 900px) { .order .wrap { grid-template-columns: 1fr; gap: 2rem; } }
+    .order .intro { position: sticky; top: 96px; }
+    @media (max-width: 900px) { .order .intro { position: static; } }
+    .contact-lines { margin-top: 1.6rem; display: grid; gap: 0.6rem; }
+    .contact-lines a { display: inline-flex; align-items: center; gap: 0.6rem; text-decoration: none; color: var(--text); }
+    .contact-lines a:hover { color: var(--cyan); }
+    .contact-lines svg { width: 18px; height: 18px; color: var(--cyan); }
+
+    form { display: grid; gap: 1.1rem; }
+    .row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+    @media (max-width: 600px) { .row { grid-template-columns: 1fr; } }
+    .field { display: grid; gap: 0.4rem; }
+    label, .legend { font-weight: 600; font-size: 0.92rem; }
+    input, select, textarea {
+      width: 100%; background: var(--night); color: var(--text); border: 1px solid var(--line); border-radius: 10px;
+      padding: 0.85rem 1rem; font: inherit; transition: border-color 0.15s ease, box-shadow 0.15s ease;
     }
-    .price-card:hover::before { transform: scaleX(1); }
+    input::placeholder, textarea::placeholder { color: #66739E; }
+    input:focus, select:focus, textarea:focus { outline: none; border-color: var(--cyan); box-shadow: 0 0 0 3px rgba(34, 211, 238, 0.18); }
+    textarea { min-height: 96px; resize: vertical; }
+    select option { background: var(--night); }
 
-    .price-tag { font-family: 'Space Grotesk', sans-serif; font-size: 2.5rem; font-weight: 700; color: var(--ink); margin-bottom: 0.25rem; }
-    .price-desc { color: var(--ink-soft); font-size: 1rem; margin-bottom: 1.5rem; }
-    .price-features { list-style: none; display: flex; flex-direction: column; gap: 0.5rem; }
-    .price-features li { display: flex; align-items: center; gap: 0.5rem; font-size: 0.9375rem; color: var(--ink-soft); }
-    .price-features svg { width: 18px; height: 18px; color: var(--sage); flex-shrink: 0; }
-    .price-cta { margin-top: 2rem; width: 100%; }
+    [hidden] { display: none !important; }
+    .link-row.fixed { grid-template-columns: 74px 1fr; }
+    .card-tag { font: 600 0.85rem 'Sora', sans-serif; color: var(--cyan); }
+    @media (max-width: 600px) { .link-row.fixed { grid-template-columns: 64px 1fr; } }
 
-    /* ─── Hero ─── */
-    .hero {
-      min-height: 100vh;
-      display: flex;
-      align-items: center;
-      position: relative;
-      padding-top: 80px;
-      padding-bottom: 80px;
-    }
+    /* Links builder */
+    .links-box { display: grid; gap: 0.7rem; padding: 1rem; border: 1px dashed var(--line); border-radius: var(--radius); }
+    .links-box[hidden], .single-link[hidden] { display: none; }
+    .link-row { display: grid; grid-template-columns: 150px 1fr 44px; gap: 0.6rem; align-items: center; animation: rowIn 0.25s ease; }
+    @keyframes rowIn { from { opacity: 0; transform: translateY(-6px); } to { opacity: 1; transform: none; } }
+    @media (max-width: 600px) { .link-row { grid-template-columns: 1fr 44px; } .link-row select { grid-column: 1 / -1; } }
+    .icon-btn { width: 44px; height: 44px; border-radius: 10px; border: 1px solid var(--line); background: transparent; color: var(--muted); cursor: pointer; font-size: 1.3rem; line-height: 1; }
+    .icon-btn:hover { border-color: #FF6B81; color: #FF6B81; }
+    .icon-btn[hidden] { display: none; }
+    .add-link { justify-self: start; background: transparent; color: var(--cyan); border: 1px solid var(--cyan); border-radius: 999px; padding: 0.55rem 1.1rem; font: 600 0.92rem 'Sora', sans-serif; cursor: pointer; }
+    .add-link:hover { background: rgba(34, 211, 238, 0.1); }
+    .hint { font-size: 0.88rem; }
 
-    .hero-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 4rem;
-      align-items: center;
-      width: 100%;
-    }
-
-    @media (max-width: 900px) {
-      .hero-grid { grid-template-columns: 1fr; gap: 3rem; text-align: center; }
-      .hero { min-height: auto; padding-top: 120px; padding-bottom: 100px; }
-    }
-
-    .hero-content { position: relative; z-index: 1; }
-
-    .hero-headline {
-      margin-bottom: 1.5rem;
-      line-height: 1.05;
-    }
-
-    .hero-headline .accent { color: var(--terracotta); }
-
-    .hero-subhead { font-size: 1.25rem; color: var(--ink-soft); margin-bottom: 2.5rem; max-width: 45ch; line-height: 1.7; }
-
-    .hero-actions { display: flex; flex-wrap: wrap; gap: 1rem; margin-bottom: 3rem; }
-
-    .hero-trust { display: flex; flex-wrap: wrap; align-items: center; gap: 1.5rem; color: var(--sand); font-size: 0.875rem; }
-    .hero-trust svg { width: 18px; height: 18px; opacity: 0.6; }
-
-    /* ─── Interactive NFC Zone ─── */
-    .tap-zone {
-      position: relative;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      min-height: 400px;
-    }
-
-    @media (max-width: 900px) {
-      .tap-zone { min-height: 300px; order: -1; }
-    }
-
-    .tap-area {
-      position: relative;
-      width: 280px;
-      height: 180px;
-      border-radius: 16px;
-      background: linear-gradient(135deg, var(--ink) 0%, var(--ink-soft) 100%);
-      border: 1px solid var(--stroke-strong);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      cursor: pointer;
-      transition: all 0.3s ease;
-      box-shadow: var(--shadow-strong);
-    }
-
-    .tap-area:hover { transform: translateY(-4px); box-shadow: 0 24px 60px rgba(10,15,26,0.15); }
-
-    .tap-area:active { transform: translateY(0) scale(0.98); }
-
-    .tap-area .phone {
-      width: 140px;
-      height: 280px;
-      border-radius: 28px;
-      background: var(--paper);
-      border: 3px solid var(--ink);
-      position: relative;
-      display: flex;
-      align-items: flex-end;
-      justify-content: center;
-      padding-bottom: 20px;
-      box-shadow: inset 0 2px 8px rgba(10,15,26,0.1), 0 4px 24px rgba(10,15,26,0.2);
-      transform: scale(0.6);
-      transform-origin: bottom center;
-    }
-
-    .tap-area .phone::before {
-      content: '';
-      position: absolute;
-      top: 16px;
-      left: 50%;
-      transform: translateX(-50%);
-      width: 60px;
-      height: 5px;
-      background: var(--ink-soft);
-      border-radius: 3px;
-    }
-
-    .tap-area .phone .screen {
-      width: 90%;
-      height: 85%;
-      background: var(--cream);
-      border-radius: 12px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      position: relative;
-      overflow: hidden;
-    }
-
-    .tap-area .phone .screen::after {
-      content: '';
-      position: absolute;
-      inset: 0;
-      background: linear-gradient(135deg, transparent 40%, rgba(0,229,192,0.03) 50%, transparent 60%);
-      pointer-events: none;
-    }
-
-    .tap-area .nfc-symbol { --size: 80px; position: relative; z-index: 1; }
-
-    .tap-label {
-      margin-top: 1.5rem;
-      text-align: center;
-    }
-    .tap-label p { font-family: 'Space Grotesk', sans-serif; font-size: 1.125rem; font-weight: 600; color: var(--ink); margin: 0; }
-    .tap-label span { display: block; margin-top: 0.25rem; font-size: 0.875rem; color: var(--sand); font-family: 'Geist', sans-serif; font-weight: 400; }
-
-    .tap-waves {
-      position: absolute;
-      inset: -20px;
-      pointer-events: none;
-    }
-    .tap-waves .wave {
-      position: absolute;
-      top: 50%; left: 50%;
-      transform: translate(-50%, -50%);
-      border: 2px solid var(--focus);
-      border-radius: 50%;
-      opacity: 0;
-      animation: waveExpand 2.5s ease-out infinite;
-    }
-    .tap-waves .wave:nth-child(2) { animation-delay: 0.8s; }
-    .tap-waves .wave:nth-child(3) { animation-delay: 1.6s; }
-
-    @keyframes waveExpand {
-      0% { width: 280px; height: 180px; border-radius: 16px; opacity: 0.6; }
-      100% { width: 400px; height: 300px; border-radius: 24px; opacity: 0; }
-    }
-
-    .tap-hint {
-      position: absolute;
-      bottom: -60px;
-      left: 50%;
-      transform: translateX(-50%);
-      display: flex;
-      align-items: center;
-      gap: 0.5rem;
-      font-size: 0.875rem;
-      color: var(--sand);
-      white-space: nowrap;
-      animation: hintPulse 3s ease-in-out infinite;
-    }
-    .tap-hint svg { width: 20px; height: 20px; color: var(--focus); animation: arrowBounce 1.5s ease-in-out infinite; }
-
-    @keyframes hintPulse { 0%, 100% { opacity: 0.5; } 50% { opacity: 1; } }
-    @keyframes arrowBounce { 0%, 100% { transform: translateX(0); } 50% { transform: translateX(4px); } }
-
-    @media (max-width: 900px) {
-      .tap-hint { display: none; }
-      .tap-waves { display: none; }
-      .tap-area .phone { transform: scale(0.5); }
-    }
-
-    /* ─── Ripple on Tap ─── */
-    .ripple {
-      position: absolute;
-      border-radius: 50%;
-      background: radial-gradient(circle at center, rgba(0,229,192,0.4) 0%, transparent 70%);
-      transform: scale(0);
-      animation: rippleOut 0.8s ease-out forwards;
-      pointer-events: none;
-    }
-    @keyframes rippleOut { to { transform: scale(4); opacity: 0; } }
-
-    /* ─── Arc Animation ─── */
-    .nfc-symbol .arc-active { stroke-dasharray: 90; stroke-dashoffset: 90; animation: arcDraw 1.2s ease forwards; }
-    @keyframes arcDraw { to { stroke-dashoffset: 0; } }
-
-    .nfc-symbol.tapped .arc-active { animation: arcPulse 0.4s ease 3; }
-    @keyframes arcPulse { 0%, 100% { opacity: 1; filter: drop-shadow(0 0 8px var(--focus)); } 50% { opacity: 0.4; filter: drop-shadow(0 0 2px var(--focus)); } }
-
-    /* ─── Features / How It Works ─── */
-    .features { background: var(--paper-warm); border-top: 1px solid var(--stroke); border-bottom: 1px solid var(--stroke); }
-    .features-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
-    @media (max-width: 900px) { .features-grid { grid-template-columns: 1fr; } }
-
-    .feature { text-align: center; padding: 1.5rem; }
-    .feature-icon { width: 64px; height: 64px; border-radius: 16px; background: var(--ink); display: flex; align-items: center; justify-content: center; margin: 0 auto 1.25rem; box-shadow: var(--shadow); }
-    .feature-icon svg { width: 28px; height: 28px; color: var(--focus); }
-    .feature h3 { margin-bottom: 0.5rem; }
-    .feature p { margin: 0; font-size: 1rem; }
-
-    /* ─── Pricing ─── */
-    .pricing { position: relative; }
-    .pricing-header { text-align: center; margin-bottom: 3rem; max-width: 600px; margin-left: auto; margin-right: auto; }
-    .pricing-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5rem; }
-    @media (max-width: 1024px) { .pricing-grid { grid-template-columns: repeat(2, 1fr); } }
-    @media (max-width: 600px) { .pricing-grid { grid-template-columns: 1fr; } }
-
-    .price-popular { border-color: var(--terracotta); box-shadow: 0 0 0 2px var(--terracotta), var(--shadow-strong); }
-    .price-popular::after { content: 'Most Popular'; position: absolute; top: -12px; left: 50%; transform: translateX(-50%); font-family: 'Space Grotesk', sans-serif; font-size: 0.625rem; font-weight: 700; letter-spacing: 0.1em; background: var(--terracotta); color: var(--paper); padding: 0.25rem 0.75rem; border-radius: 100px; white-space: nowrap; }
-
-    .price-note { text-align: center; margin-top: 3rem; color: var(--sand); font-size: 0.9375rem; }
-    .price-note strong { color: var(--ink); }
-
-    /* ─── Contact / Order Form ─── */
-    .contact { background: var(--ink); color: var(--paper); position: relative; overflow: hidden; }
-    .contact::before {
-      content: '';
-      position: absolute;
-      top: -50%; right: -10%;
-      width: 60%; height: 200%;
-      background: radial-gradient(ellipse at center, var(--terracotta) 0%, transparent 70%);
-      opacity: 0.08;
-      pointer-events: none;
-    }
-    .contact .wrapper { position: relative; z-index: 1; display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: start; }
-    @media (max-width: 900px) { .contact .wrapper { grid-template-columns: 1fr; gap: 2.5rem; } }
-
-    .contact h2 { color: var(--paper); }
-    .contact p { color: var(--sand); }
-
-    .contact-form { display: flex; flex-direction: column; gap: 1.25rem; }
-    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
-    @media (max-width: 600px) { .form-row { grid-template-columns: 1fr; } }
-
-    .form-group { display: flex; flex-direction: column; gap: 0.5rem; }
-    .form-group label { font-family: 'Space Grotesk', sans-serif; font-size: 0.875rem; font-weight: 600; color: var(--paper); }
-    .form-group input, .form-group select, .form-group textarea {
-      background: var(--paper-warm);
-      border: 1px solid var(--stroke-strong);
-      border-radius: 10px;
-      padding: 1rem 1.25rem;
-      font-family: 'Geist', sans-serif;
-      font-size: 1rem;
-      color: var(--ink);
-      transition: border-color 0.2s ease, box-shadow 0.2s ease;
-    }
-    .form-group input::placeholder, .form-group textarea::placeholder { color: var(--sand); }
-    .form-group input:focus, .form-group select:focus, .form-group textarea:focus { outline: none; border-color: var(--focus); box-shadow: 0 0 0 3px rgba(0,229,192,0.2); }
-    .form-group textarea { min-height: 120px; resize: vertical; }
-
-    .form-submit { margin-top: 0.5rem; width: 100%; }
-
-    .contact-info { display: flex; flex-direction: column; gap: 1.5rem; }
-    .contact-item { display: flex; align-items: flex-start; gap: 1rem; padding: 1.25rem; background: var(--paper-warm); border: 1px solid var(--stroke); border-radius: 14px; transition: all 0.2s ease; }
-    .contact-item:hover { border-color: var(--terracotta); background: rgba(200,92,58,0.05); }
-    .contact-icon { width: 44px; height: 44px; border-radius: 12px; background: var(--terracotta); display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
-    .contact-icon svg { width: 20px; height: 20px; color: var(--paper); }
-    .contact-text strong { display: block; color: var(--paper); font-family: 'Space Grotesk', sans-serif; margin-bottom: 0.25rem; }
-    .contact-text a, .contact-text span { color: var(--sand); text-decoration: none; font-size: 0.9375rem; transition: color 0.2s ease; }
-    .contact-text a:hover { color: var(--focus); }
-
-    .contact-social { display: flex; gap: 0.75rem; margin-top: 0.5rem; }
-    .contact-social a { width: 44px; height: 44px; border-radius: 12px; background: var(--paper-warm); border: 1px solid var(--stroke); display: flex; align-items: center; justify-content: center; color: var(--ink-soft); transition: all 0.2s ease; }
-    .contact-social a:hover { background: var(--terracotta); border-color: var(--terracotta); color: var(--paper); transform: translateY(-2px); }
-    .contact-social svg { width: 20px; height: 20px; }
-
-    /* ─── Footer ─── */
-    footer { background: var(--ink); color: var(--paper); padding: 3rem 0; }
-    .footer-grid { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1.5rem; }
-    footer p { color: var(--sand); margin: 0; font-size: 0.9375rem; }
-    footer a { color: var(--sand); text-decoration: none; transition: color 0.2s ease; }
-    footer a:hover { color: var(--focus); }
-    .footer-links { display: flex; gap: 2rem; }
-    .footer-links a { font-size: 0.875rem; }
-
-    /* ─── Reveal Animations ─── */
-    .reveal { opacity: 0; transform: translateY(30px); transition: opacity 0.8s cubic-bezier(0.34, 1.56, 0.64, 1), transform 0.8s cubic-bezier(0.34, 1.56, 0.64, 1); }
-    .reveal.visible { opacity: 1; transform: translateY(0); }
-    .reveal-delay-1 { transition-delay: 0.1s; }
-    .reveal-delay-2 { transition-delay: 0.2s; }
-    .reveal-delay-3 { transition-delay: 0.3s; }
-    .reveal-delay-4 { transition-delay: 0.4s; }
+    footer { padding: 2rem 0; border-top: 1px solid var(--line); }
+    footer .wrap { display: flex; flex-wrap: wrap; gap: 1rem 2rem; justify-content: space-between; align-items: center; }
+    footer p, footer a { font-size: 0.92rem; color: var(--muted); text-decoration: none; }
+    footer a:hover { color: var(--cyan); }
+    .foot-links { display: flex; gap: 1.5rem; flex-wrap: wrap; }
 
     @media (prefers-reduced-motion: reduce) {
-      .reveal { opacity: 1; transform: none; transition: none; }
+      *, *::before, *::after { animation: none !important; transition: none !important; }
+      html { scroll-behavior: auto; }
     }
-
-    /* ─── Floating Particles ─── */
-    .particles { position: fixed; inset: 0; pointer-events: none; z-index: 0; overflow: hidden; }
-    .particle { position: absolute; border-radius: 50%; opacity: 0; }
   </style>
 </head>
 <body>
-  <canvas class="ripple-canvas" aria-hidden="true"></canvas>
-  <div class="particles" aria-hidden="true"></div>
 
-  <header class="hero section">
-    <div class="wrapper">
-      <div class="hero-grid">
-        <div class="hero-content reveal">
-          <span class="eyebrow">NFC Technology</span>
-          <h1 class="hero-headline">Custom NFC Cards & Stickers<br><span class="accent">That Just Work</span></h1>
-          <p class="hero-subhead">Tap your phone. Instantly share links, contacts, reviews, payments — anything. No apps. No friction. Made in Ben Ahmed, Morocco.</p>
-          <div class="hero-actions">
-            <a href="https://wa.me/212618876819?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B7%D9%84%D8%A8%20%D8%A8%D8%B7%D8%A7%D9%82%D8%A9%20NFC%20%D9%85%D9%86%20LAMSA" class="btn btn-terracotta" target="_blank" rel="noopener">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21l1.65-4.8A9 9 0 1 1 8 19.4L3 21z"/><g transform="translate(6.8 6.8) scale(0.42)"><path stroke-width="4" d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></g></svg>
-              <span>Order on WhatsApp</span>
-            </a>
-            <a href="tel:+212618876819" class="btn btn-secondary">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-              <span>Call Us</span>
-            </a>
-          </div>
-          <div class="hero-trust">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg>
-            <span>Free QR & Logo with every card</span>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg>
-            <span>Ships worldwide from Morocco</span>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg>
-            <span>WhatsApp support in Darija / Français / English</span>
-          </div>
-        </div>
-
-        <div class="tap-zone reveal reveal-delay-1">
-          <div class="tap-waves" aria-hidden="true">
-            <div class="wave"></div>
-            <div class="wave"></div>
-            <div class="wave"></div>
-          </div>
-          <div class="tap-area" id="tapArea" role="button" tabindex="0" aria-label="Tap to experience NFC">
-            <div class="phone">
-              <div class="screen">
-                <div class="nfc-symbol" id="nfcSymbol">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <rect x="1.5" y="1.5" width="21" height="21" rx="6" class="arc"/>
-                    <path d="M8 9a4 4 0 0 1 0 6" class="arc"/>
-                    <path d="M11 7a7 7 0 0 1 0 10" class="arc"/>
-                    <path d="M14 5a10 10 0 0 1 0 14" class="arc arc-active"/>
-                  </svg>
-                </div>
-              </div>
-            </div>
-            <div class="tap-label">
-              <p>Tap to Try</p>
-              <span>Hold your phone here</span>
-            </div>
-          </div>
-          <div class="tap-hint" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg>
-            Try tapping the card
-          </div>
-        </div>
-      </div>
+  <header class="topbar">
+    <div class="wrap">
+      <a class="brand" href="#top" aria-label="LAMSA home">
+        <img class="brand-logo" src="data:image/jpeg;base64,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" alt="LAMSA logo" width="34" height="34">
+        LAMSA
+      </a>
+      <a class="btn btn-main btn-small" href="#order">Order a card</a>
     </div>
   </header>
 
-  <section class="features section">
-    <div class="wrapper">
-      <div class="features-grid">
-        <article class="feature reveal">
-          <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></div>
-          <h3>Instant Tap</h3>
-          <p>No apps, no pairing. Works on every phone since 2015.</p>
-        </article>
-        <article class="feature reveal reveal-delay-1">
-          <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></div>
-          <h3>Reprogram Anytime</h3>
-          <p>Change the link whenever. Your card evolves with your business.</p>
-        </article>
-        <article class="feature reveal reveal-delay-2">
-          <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg></div>
-          <h3>Built to Last</h3>
-          <p>Waterproof PVC, 10+ year lifespan. Stickers use 3M adhesive.</p>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <section class="pricing section">
-    <div class="wrapper">
-      <header class="pricing-header reveal">
-        <span class="eyebrow">Simple Pricing</span>
-        <h2>Transparent. No Hidden Fees.</h2>
-        <p>Every card includes free QR code, logo printing, and lifetime link management.</p>
-      </header>
-      <div class="pricing-grid">
-        <article class="card price-card reveal" data-price="100">
-          <div class="price-tag">100 DH</div>
-          <p class="price-desc">Single card with any link</p>
-          <ul class="price-features">
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Any URL / social / contact</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Free QR code printed</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Logo included</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Reprogram anytime</li>
-          </ul>
-          <a href="https://wa.me/212618876819?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B7%D9%84%D8%A8%20%D9%88%D8%A7%D8%AD%D8%AF%20%D9%84%D9%84%D8%A8%D9%8A%D8%B9%D8%A9%20%D8%A7%D9%84%D9%85%D9%86%D9%81%D8%B1%D8%AF%D8%A9" class="btn btn-secondary price-cta" target="_blank" rel="noopener">Order This</a>
-        </article>
-
-        <article class="card price-card price-popular reveal reveal-delay-1" data-price="250" style="position: relative;">
-          <div class="price-tag">250 DH</div>
-          <p class="price-desc">Pack of 3 cards — save 50 DH</p>
-          <ul class="price-features">
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Mix & match links</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>3 free QR codes</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>3 logos included</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Priority support</li>
-          </ul>
-          <a href="https://wa.me/212618876819?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%AD%D8%B2%D9%85%D8%A9%203%20%D8%A8%D9%8A%D8%B9%D8%A7%D8%AA" class="btn btn-terracotta price-cta" target="_blank" rel="noopener">Get the Pack</a>
-        </article>
-
-        <article class="card price-card reveal reveal-delay-2" data-price="180">
-          <div class="price-tag">180 DH</div>
-          <p class="price-desc">Business card with NFC</p>
-          <ul class="price-features">
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Full custom design</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Premium matte finish</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Contact auto-save</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Metal option available</li>
-          </ul>
-          <a href="https://wa.me/212618876819?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A8%D9%8A%D8%B9%D8%A9%20%D8%A3%D8%B9%D9%85%D8%A7%D9%84" class="btn btn-secondary price-cta" target="_blank" rel="noopener">Order This</a>
-        </article>
-
-        <article class="card price-card reveal reveal-delay-3" data-price="100">
-          <div class="price-tag">100 DH</div>
-          <p class="price-desc">Google Reviews card</p>
-          <ul class="price-features">
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Direct to your listing</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>"Tap for 5★" design</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Table tent included</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Analytics dashboard</li>
-          </ul>
-          <a href="https://wa.me/212618876819?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A8%D9%8A%D8%B9%D8%A9%20Google%20Reviews" class="btn btn-secondary price-cta" target="_blank" rel="noopener">Order This</a>
-        </article>
-      </div>
-      <p class="price-note reveal reveal-delay-4"><strong>Stickers included free</strong> with every card order · Bulk pricing for 10+ cards · WhatsApp us for custom quotes</p>
-    </div>
-  </section>
-
-  <section class="contact section">
-    <div class="wrapper">
-      <div class="reveal">
-        <span class="eyebrow" style="color: var(--focus);">Get Yours</span>
-        <h2>Ready to Tap Into More Business?</h2>
-        <p>Tell us what you need. We'll reply on WhatsApp within the hour.</p>
-      </div>
-
-      <form class="contact-form reveal reveal-delay-1" id="orderForm" action="https://formspree.io/f/your-form-id" method="POST">
-        <div class="form-row">
-          <div class="form-group">
-            <label for="name">Name</label>
-            <input type="text" id="name" name="name" placeholder="Your name" required>
+  <main id="top">
+    <section class="hero">
+      <div class="wrap">
+        <div>
+          <h1>One tap, and they’re on your page.</h1>
+          <p class="lead">NFC cards with your logo for shops and businesses in Ben Ahmed. Your customer taps their phone on the card and lands on your Instagram, Facebook, Google reviews or business card.</p>
+          <div class="hero-actions">
+            <a class="btn btn-main" href="#order">Order your card</a>
+            <a class="btn btn-ghost" href="https://wa.me/212618876819" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.65-4.8A9 9 0 1 1 8 19.4L3 21z"/></svg>
+              WhatsApp us
+            </a>
           </div>
-          <div class="form-group">
-            <label for="phone">WhatsApp Number</label>
-            <input type="tel" id="phone" name="phone" placeholder="+212 6XX XXXX XX" required>
-          </div>
+          <p class="hero-note">From 100 DH. QR code and logo are free.</p>
         </div>
-        <div class="form-row">
-          <div class="form-group">
-            <label for="product">Product</label>
-            <select id="product" name="product" required>
-              <option value="">Choose...</option>
-              <option value="single">Single Card — 100 DH</option>
-              <option value="pack3">Pack of 3 — 250 DH</option>
-              <option value="business">Business Card — 180 DH</option>
-              <option value="reviews">Google Reviews Card — 100 DH</option>
-              <option value="custom">Custom / Bulk (10+)</option>
-            </select>
-          </div>
-          <div class="form-group">
-            <label for="quantity">Quantity</label>
-            <input type="number" id="quantity" name="quantity" min="1" value="1" required style="padding: 1rem 1.25rem;">
-          </div>
-        </div>
-        <div class="form-group">
-          <label for="link">Link to Program</label>
-          <input type="url" id="link" name="link" placeholder="https://instagram.com/yourhandle or https://wa.me/...">
-        </div>
-        <div class="form-group">
-          <label for="notes">Notes (logo, design ideas, language...)</label>
-          <textarea id="notes" name="notes" placeholder="e.g., 'Logo attached, prefer Arabic + French, matte finish'"></textarea>
-        </div>
-        <button type="submit" class="btn btn-terracotta form-submit" style="justify-content: center;">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21l1.65-4.8A9 9 0 1 1 8 19.4L3 21z"/><g transform="translate(6.8 6.8) scale(0.42)"><path stroke-width="4" d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-          <span>Send Order to WhatsApp</span>
-        </button>
-      </form>
 
-      <div class="contact-info reveal reveal-delay-2">
-        <div class="contact-item">
-          <div class="contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div>
-          <div class="contact-text">
-            <strong>WhatsApp (Fastest)</strong>
-            <a href="https://wa.me/212618876819">+212 6 18 87 68 19</a>
+        <div class="tap">
+          <button class="card-demo" id="demoCard" type="button" aria-label="Try the tap demo">
+            <svg class="nfc" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 9a4 4 0 0 1 0 6"/><path d="M11 7a7 7 0 0 1 0 10"/><path d="M14 5a10 10 0 0 1 0 14"/></svg>
+            <span class="ring"></span><span class="ring"></span>
+            <span class="card-top">
+              <img class="card-logo" src="data:image/jpeg;base64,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" alt="" width="46" height="46">
+              <span class="name">LAMSA</span>
+            </span>
+            <span class="sub">Tap this card to try it</span>
+          </button>
+          <div class="phone-chip" id="demoChip" role="status" aria-live="polite">
+            <span class="dot"></span><span id="demoText">Waiting for a tap…</span>
           </div>
-        </div>
-        <div class="contact-item">
-          <div class="contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div>
-          <div class="contact-text">
-            <strong>Call</strong>
-            <a href="tel:+212618876819">+212 6 18 87 68 19</a>
-          </div>
-        </div>
-        <div class="contact-item">
-          <div class="contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><line x1="9" y1="9" x2="9.01" y2="9"/><line x1="15" y1="9" x2="15.01" y2="9"/></svg></div>
-          <div class="contact-text">
-            <strong>Instagram</strong>
-            <a href="https://www.instagram.com/bilal_reeg" target="_blank" rel="noopener">@bilal_reeg</a>
-          </div>
-        </div>
-        <div class="contact-social">
-          <a href="https://wa.me/212618876819" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21l1.65-4.8A9 9 0 1 1 8 19.4L3 21z"/><g transform="translate(6.8 6.8) scale(0.42)"><path stroke-width="4" d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></g></svg></a>
-          <a href="https://www.instagram.com/bilal_reeg" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
+
+    <section class="steps">
+      <div class="wrap">
+        <h2>How you get your card</h2>
+        <ol class="step-list">
+          <li>
+            <h3>Choose a card</h3>
+            <p>Pick one card, a pack of three, a Google Reviews card or a business card.</p>
+          </li>
+          <li>
+            <h3>Send us your links</h3>
+            <p>Your logo and the links you want: Instagram, Facebook, WhatsApp, Google reviews.</p>
+          </li>
+          <li>
+            <h3>Get it programmed</h3>
+            <p>We set up your card with your logo and QR code. Your customers just tap.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="prices" id="prices">
+      <div class="wrap">
+        <h2>Prices</h2>
+        <p>Pick what fits your business. You pay in dirhams, the order goes through WhatsApp.</p>
+
+        <div class="price-list">
+          <div class="price-row">
+            <div>
+              <h3>Single card</h3>
+              <p>One card with any one social link.</p>
+            </div>
+            <div class="price">100 <small>DH</small></div>
+            <button class="btn btn-ghost btn-small" type="button" data-product="single">Order</button>
+          </div>
+          <div class="price-row">
+            <div>
+              <h3>Pack of 3 cards</h3>
+              <p>Three cards in one order. <span class="save">You save 50 DH.</span></p>
+            </div>
+            <div class="price">250 <small>DH</small></div>
+            <button class="btn btn-main btn-small" type="button" data-product="pack3">Order</button>
+          </div>
+          <div class="price-row">
+            <div>
+              <h3>Google Reviews card</h3>
+              <p>Customers tap and land on your Google review page.</p>
+            </div>
+            <div class="price">100 <small>DH</small></div>
+            <button class="btn btn-ghost btn-small" type="button" data-product="reviews">Order</button>
+          </div>
+          <div class="price-row">
+            <div>
+              <h3>Business card</h3>
+              <p>Your contact and as many links as you need, all in one tap.</p>
+            </div>
+            <div class="price">180 <small>DH</small></div>
+            <button class="btn btn-ghost btn-small" type="button" data-product="business">Order</button>
+          </div>
+        </div>
+
+        <p class="free-note">QR code, logo and stickers are free with your order.</p>
+      </div>
+    </section>
+
+    <section class="order" id="order">
+      <div class="wrap">
+        <div class="intro">
+          <h2>Order your card</h2>
+          <p>Fill in the form and it opens WhatsApp with your order ready to send. We reply there.</p>
+          <div class="contact-lines">
+            <a href="https://wa.me/212618876819" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.65-4.8A9 9 0 1 1 8 19.4L3 21z"/></svg>
+              WhatsApp +212 6 18 87 68 19
+            </a>
+            <a href="tel:+212618876819">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              Call +212 6 18 87 68 19
+            </a>
+            <a href="https://www.instagram.com/bilal_reeg" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></svg>
+              Instagram @bilal_reeg
+            </a>
+          </div>
+        </div>
+
+        <form id="orderForm" novalidate>
+          <div class="row">
+            <div class="field">
+              <label for="name">Name</label>
+              <input id="name" name="name" type="text" autocomplete="name" placeholder="Your name" required>
+            </div>
+            <div class="field">
+              <label for="phone">WhatsApp number</label>
+              <input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="06 XX XX XX XX" required>
+            </div>
+          </div>
+
+          <div class="row">
+            <div class="field">
+              <label for="product">Card</label>
+              <select id="product" name="product" required>
+                <option value="">Choose a card</option>
+                <option value="single">Single card — 100 DH</option>
+                <option value="pack3">Pack of 3 — 250 DH</option>
+                <option value="reviews">Google Reviews card — 100 DH</option>
+                <option value="business">Business card — 180 DH</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="qty" id="qtyLabel">Quantity</label>
+              <input id="qty" name="qty" type="number" min="1" value="1" required>
+            </div>
+          </div>
+
+          <!-- Links: one card = one link. Business card = many links. -->
+          <div class="field" id="linksField" hidden>
+            <span class="legend" id="linksLegend">Link</span>
+            <div class="links-box" role="group" aria-labelledby="linksLegend">
+              <p class="hint" id="linksHint"></p>
+              <div id="linkRows"></div>
+              <button class="add-link" id="addLink" type="button" hidden>+ Add another link</button>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="notes">Notes (optional)</label>
+            <textarea id="notes" name="notes" placeholder="Logo, colors, language, anything we should know"></textarea>
+          </div>
+
+          <button class="btn btn-main" type="submit">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.65-4.8A9 9 0 1 1 8 19.4L3 21z"/></svg>
+            Send order on WhatsApp
+          </button>
+        </form>
+      </div>
+    </section>
+  </main>
 
   <footer>
-    <div class="wrapper">
-      <div class="footer-grid">
-        <p>LAMSA · Ben Ahmed, Morocco</p>
-        <nav class="footer-links">
-          <a href="https://wa.me/212618876819" target="_blank" rel="noopener">WhatsApp</a>
-          <a href="https://www.instagram.com/bilal_reeg" target="_blank" rel="noopener">Instagram</a>
-          <a href="data:text/vcard;charset=utf-8,BEGIN%3AVCARD%0AVERSION%3A3.0%0AFN%3ALAMSA%0AORG%3ALAMSA%0ATEL%3BTYPE%3DCELL%3A%2B212618876819%0AADR%3BTYPE%3DWORK%3A%3B%3B%3BBen%20Ahmed%3B%3B%3BMorocco%0AEND%3AVCARD" download="LAMSA.vcf">Save Contact</a>
-        </nav>
-      </div>
+    <div class="wrap">
+      <p><strong style="color:var(--text)">LAMSA</strong> · NFC cards · Ben Ahmed, Morocco</p>
+      <nav class="foot-links" aria-label="Footer">
+        <a href="https://wa.me/212618876819" target="_blank" rel="noopener">WhatsApp</a>
+        <a href="https://www.instagram.com/bilal_reeg" target="_blank" rel="noopener">Instagram</a>
+        <a href="data:text/vcard;charset=utf-8,BEGIN%3AVCARD%0AVERSION%3A3.0%0AFN%3ALAMSA%0AORG%3ALAMSA%0ATEL%3BTYPE%3DCELL%3A%2B212618876819%0AADR%3BTYPE%3DWORK%3A%3B%3B%3BBen%20Ahmed%3B%3B%3BMorocco%0AEND%3AVCARD" download="LAMSA.vcf">Save contact</a>
+      </nav>
     </div>
   </footer>
 
   <script>
-    // ─── Tap Zone Interaction ───
-    const tapArea = document.getElementById('tapArea');
-    const nfcSymbol = document.getElementById('nfcSymbol');
-    const rippleCanvas = document.querySelector('.ripple-canvas');
-    const particlesContainer = document.querySelector('.particles');
-    let tapCount = 0;
+    (function () {
+      /* ── Tap demo ── */
+      var card = document.getElementById('demoCard');
+      var chip = document.getElementById('demoChip');
+      var chipText = document.getElementById('demoText');
+      var demoSteps = ['Opening your Instagram…', 'Opening your Facebook page…', 'Opening your Google reviews…', 'Opening your business card…'];
+      var demoIndex = 0;
+      var chipTimer = null;
 
-    // Size canvas
-    function resizeCanvas() {
-      rippleCanvas.width = window.innerWidth;
-      rippleCanvas.height = window.innerHeight;
-    }
-    resizeCanvas();
-    window.addEventListener('resize', resizeCanvas);
-
-    const ctx = rippleCanvas.getContext('2d');
-    const ripples = [];
-
-    function createRipple(x, y) {
-      ripples.push({ x, y, radius: 0, maxRadius: Math.max(window.innerWidth, window.innerHeight), opacity: 1 });
-    }
-
-    function animateRipples() {
-      ctx.clearRect(0, 0, rippleCanvas.width, rippleCanvas.height);
-      for (let i = ripples.length - 1; i >= 0; i--) {
-        const r = ripples[i];
-        r.radius += r.maxRadius / 40;
-        r.opacity = 1 - r.radius / r.maxRadius;
-        if (r.opacity <= 0) { ripples.splice(i, 1); continue; }
-        ctx.beginPath();
-        ctx.arc(r.x, r.y, r.radius, 0, Math.PI * 2);
-        const gradient = ctx.createRadialGradient(r.x, r.y, r.radius * 0.3, r.x, r.y, r.radius);
-        gradient.addColorStop(0, 'rgba(0,229,192,0)');
-        gradient.addColorStop(0.5, `rgba(0,229,192,${0.15 * r.opacity})`);
-        gradient.addColorStop(1, 'rgba(0,229,192,0)');
-        ctx.fillStyle = gradient;
-        ctx.fill();
-      }
-      requestAnimationFrame(animateRipples);
-    }
-    animateRipples();
-
-    function triggerTap(clientX, clientY) {
-      tapCount++;
-      nfcSymbol.classList.remove('tapped');
-      void nfcSymbol.offsetWidth; // force reflow
-      nfcSymbol.classList.add('tapped');
-      createRipple(clientX, clientY);
-      createParticles(clientX, clientY);
-      hapticFeedback();
-      if (navigator.vibrate) navigator.vibrate([10, 30, 10]);
-    }
-
-    function createParticles(x, y) {
-      const colors = ['#00E5C0', '#C85C3A', '#8AB89C', '#D4C4B0'];
-      for (let i = 0; i < 12; i++) {
-        const p = document.createElement('div');
-        p.className = 'particle';
-        const size = Math.random() * 8 + 4;
-        p.style.width = `${size}px`;
-        p.style.height = `${size}px`;
-        p.style.left = `${x}px`;
-        p.style.top = `${y}px`;
-        p.style.background = colors[Math.floor(Math.random() * colors.length)];
-        p.style.opacity = '1';
-        const angle = (Math.PI * 2 * i) / 12;
-        const distance = 80 + Math.random() * 60;
-        const tx = Math.cos(angle) * distance;
-        const ty = Math.sin(angle) * distance;
-        p.animate([
-          { transform: 'translate(-50%, -50%) scale(1)', opacity: 1 },
-          { transform: `translate(calc(-50% + ${tx}px), calc(-50% + ${ty}px)) scale(0)`, opacity: 0 }
-        ], { duration: 600, easing: 'cubic-bezier(0.34, 1.56, 0.64, 1)' }).onfinish = () => p.remove();
-        particlesContainer.appendChild(p);
-      }
-    }
-
-    function hapticFeedback() {
-      // iOS haptic
-      if (window.DeviceMotionEvent && typeof window.DeviceMotionEvent.requestPermission === 'function') {
-        // iOS 13+ requires permission
-      }
-    }
-
-    tapArea.addEventListener('click', (e) => triggerTap(e.clientX, e.clientY));
-    tapArea.addEventListener('keydown', (e) => {
-      if (e.key === 'Enter' || e.key === ' ') {
-        e.preventDefault();
-        const rect = tapArea.getBoundingClientRect();
-        triggerTap(rect.left + rect.width / 2, rect.top + rect.height / 2);
-      }
-    });
-
-    // ─── Reveal on Scroll ───
-    const revealElements = document.querySelectorAll('.reveal');
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('visible');
-          observer.unobserve(entry.target);
-        }
+      card.addEventListener('click', function () {
+        card.classList.remove('go');
+        void card.offsetWidth;
+        card.classList.add('go');
+        chip.classList.remove('show');
+        void chip.offsetWidth;
+        chipText.textContent = demoSteps[demoIndex % demoSteps.length];
+        chip.classList.add('show');
+        demoIndex++;
+        if (navigator.vibrate) { try { navigator.vibrate(15); } catch (e) {} }
+        clearTimeout(chipTimer);
+        chipTimer = setTimeout(function () { chip.classList.remove('show'); chipText.textContent = 'Waiting for a tap…'; }, 2600);
       });
-    }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
 
-    revealElements.forEach(el => observer.observe(el));
+      /* ── Order form ── */
+      var WA = '212618876819';
+      var LINK_TYPES = ['Instagram', 'Facebook', 'WhatsApp', 'TikTok', 'Website', 'Google Maps', 'Other'];
+      var MAX_ROWS = 12;
+      var PRODUCTS = {
+        single: 'بطاقة واحدة (100 DH)',
+        pack3: 'حزمة 3 بطاقات (250 DH)',
+        reviews: 'بطاقة Google Reviews (100 DH)',
+        business: 'بطاقة أعمال (180 DH)'
+      };
+      var PLACEHOLDERS = {
+        single: 'instagram.com/yourshop or any link',
+        pack3: 'Link for this card',
+        reviews: 'Your Google review link'
+      };
 
-    // ─── Form → WhatsApp ───
-    const form = document.getElementById('orderForm');
-    form.addEventListener('submit', (e) => {
-      e.preventDefault();
-      const data = new FormData(form);
-      const params = new URLSearchParams();
-      params.append('name', data.get('name'));
-      params.append('phone', data.get('phone'));
-      params.append('product', data.get('product'));
-      params.append('quantity', data.get('quantity'));
-      params.append('link', data.get('link') || '—');
-      params.append('notes', data.get('notes') || '—');
-      const msg = `New LAMSA Order%0A%0AName: ${data.get('name')}%0APhone: ${data.get('phone')}%0AProduct: ${data.get('product')}%0AQty: ${data.get('quantity')}%0ALink: ${data.get('link') || '—'}%0ANotes: ${data.get('notes') || '—'}`;
-      window.open(`https://wa.me/212618876819?text=${msg}`, '_blank');
-    });
+      var form = document.getElementById('orderForm');
+      var productSel = document.getElementById('product');
+      var qtyInput = document.getElementById('qty');
+      var qtyLabel = document.getElementById('qtyLabel');
+      var linksField = document.getElementById('linksField');
+      var linksLegend = document.getElementById('linksLegend');
+      var linksHint = document.getElementById('linksHint');
+      var linkRows = document.getElementById('linkRows');
+      var addBtn = document.getElementById('addLink');
+      var mode = '';
 
-    // ─── Subtle Parallax on Hero ───
-    const hero = document.querySelector('.hero');
-    const tapZone = document.querySelector('.tap-zone');
-    let rafId = null;
-    function parallax() {
-      const scrollY = window.scrollY;
-      if (tapZone && scrollY < window.innerHeight) {
-        tapZone.style.transform = `translateY(${scrollY * 0.15}px)`;
+      function qty() { return Math.max(1, parseInt(qtyInput.value, 10) || 1); }
+
+      /* Fixed rows: one card = one link */
+      function buildFixed(count, placeholder) {
+        var old = Array.prototype.map.call(linkRows.querySelectorAll('input'), function (i) { return i.value; });
+        linkRows.innerHTML = '';
+        for (var i = 0; i < count; i++) {
+          var row = document.createElement('div');
+          row.className = 'link-row fixed';
+          row.style.marginBottom = '0.6rem';
+
+          var tag = document.createElement('span');
+          tag.className = 'card-tag';
+          tag.textContent = count === 1 ? 'Link' : 'Card ' + (i + 1);
+
+          var input = document.createElement('input');
+          input.type = 'text';
+          input.inputMode = 'url';
+          input.setAttribute('aria-label', count === 1 ? 'Link' : 'Link for card ' + (i + 1));
+          input.placeholder = placeholder;
+          input.value = old[i] || '';
+
+          row.appendChild(tag);
+          row.appendChild(input);
+          linkRows.appendChild(row);
+        }
       }
-      rafId = requestAnimationFrame(parallax);
-    }
-    if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-      rafId = requestAnimationFrame(parallax);
-    }
 
-    // ─── Cleanup on unload ───
-    window.addEventListener('beforeunload', () => cancelAnimationFrame(rafId));
+      /* Free rows: business card, as many links as needed */
+      function updateRemoveButtons() {
+        var rows = linkRows.querySelectorAll('.link-row');
+        rows.forEach(function (row) { row.querySelector('.icon-btn').hidden = rows.length === 1; });
+        addBtn.disabled = rows.length >= MAX_ROWS;
+        addBtn.style.opacity = rows.length >= MAX_ROWS ? '0.4' : '1';
+      }
+
+      function addRow(focusIt) {
+        var count = linkRows.querySelectorAll('.link-row').length;
+        if (count >= MAX_ROWS) return;
+
+        var row = document.createElement('div');
+        row.className = 'link-row';
+        row.style.marginBottom = '0.6rem';
+
+        var sel = document.createElement('select');
+        sel.setAttribute('aria-label', 'Link type');
+        LINK_TYPES.forEach(function (t) {
+          var o = document.createElement('option');
+          o.value = t; o.textContent = t;
+          sel.appendChild(o);
+        });
+        sel.selectedIndex = Math.min(count, LINK_TYPES.length - 1);
+
+        var input = document.createElement('input');
+        input.type = 'text';
+        input.inputMode = 'url';
+        input.setAttribute('aria-label', 'Link address');
+        input.placeholder = 'Paste your link or @username';
+
+        var rm = document.createElement('button');
+        rm.type = 'button';
+        rm.className = 'icon-btn';
+        rm.setAttribute('aria-label', 'Remove this link');
+        rm.textContent = '×';
+        rm.addEventListener('click', function () { row.remove(); updateRemoveButtons(); });
+
+        row.appendChild(sel); row.appendChild(input); row.appendChild(rm);
+        linkRows.appendChild(row);
+        updateRemoveButtons();
+        if (focusIt) input.focus();
+      }
+
+      function sync() {
+        var p = productSel.value;
+        if (!p) { linksField.hidden = true; mode = ''; return; }
+        linksField.hidden = false;
+
+        if (p === 'business') {
+          qtyLabel.textContent = 'Number of cards';
+          linksLegend.textContent = 'Links on your business card';
+          linksHint.textContent = 'A business card can hold many links. Add as many as you need: Instagram, Facebook, WhatsApp, website, Google Maps.';
+          if (mode !== 'free') { linkRows.innerHTML = ''; mode = 'free'; addRow(false); }
+          addBtn.hidden = false;
+          return;
+        }
+
+        var count = p === 'pack3' ? 3 * qty() : qty();
+        var capped = count > MAX_ROWS;
+        if (capped) count = MAX_ROWS;
+
+        qtyLabel.textContent = p === 'pack3' ? 'Number of packs' : 'Number of cards';
+        linksLegend.textContent = count === 1 ? 'Link for your card' : 'One link for each card';
+        linksHint.textContent = 'One card = one link.' + (p === 'pack3' ? ' A pack has 3 cards, so 3 links.' : '') +
+          (capped ? ' For more than ' + MAX_ROWS + ' cards, send the remaining links on WhatsApp.' : '');
+        if (mode !== 'fixed') { linkRows.innerHTML = ''; mode = 'fixed'; }
+        addBtn.hidden = true;
+        buildFixed(count, PLACEHOLDERS[p]);
+      }
+
+      addBtn.addEventListener('click', function () { addRow(true); });
+      productSel.addEventListener('change', sync);
+      qtyInput.addEventListener('input', sync);
+
+      document.querySelectorAll('[data-product]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          productSel.value = btn.getAttribute('data-product');
+          sync();
+          document.getElementById('order').scrollIntoView({ behavior: 'smooth' });
+          setTimeout(function () { document.getElementById('name').focus({ preventScroll: true }); }, 500);
+        });
+      });
+
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        var name = form.name.value.trim();
+        var phone = form.phone.value.trim();
+        var product = productSel.value;
+
+        if (!name || !phone || !product) {
+          (!name ? form.name : !phone ? form.phone : productSel).focus();
+          return;
+        }
+
+        var lines = [
+          'طلب جديد من موقع LAMSA',
+          '',
+          'الاسم: ' + name,
+          'الهاتف: ' + phone,
+          'المنتج: ' + PRODUCTS[product],
+          'الكمية: ' + qty()
+        ];
+
+        var items = [];
+        if (product === 'business') {
+          linkRows.querySelectorAll('.link-row').forEach(function (row) {
+            var val = row.querySelector('input').value.trim();
+            if (val) items.push(row.querySelector('select').value + ': ' + val);
+          });
+        } else {
+          linkRows.querySelectorAll('.link-row').forEach(function (row, i, all) {
+            var val = row.querySelector('input').value.trim();
+            if (val) items.push((all.length === 1 ? 'البطاقة' : 'البطاقة ' + (i + 1)) + ': ' + val);
+          });
+        }
+        if (items.length) {
+          lines.push(product === 'business' ? 'الروابط:' : 'الروابط (رابط لكل بطاقة):');
+          items.forEach(function (it, i) { lines.push(product === 'business' ? (i + 1) + ') ' + it : it); });
+        }
+
+        if (form.notes.value.trim()) lines.push('ملاحظات: ' + form.notes.value.trim());
+
+        window.open('https://wa.me/' + WA + '?text=' + encodeURIComponent(lines.join('\n')), '_blank', 'noopener');
+      });
+
+      sync();
+    })();
   </script>
 </body>
 </html>
